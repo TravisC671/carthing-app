@@ -1,0 +1,45 @@
+.time-text {
+  /* font-geist */
+  font-family: "Geist", sans-serif;
+
+  /* text-9xl */
+  font-size: 8rem; 
+  line-height: 1;
+
+  color: #202020;
+  /* relative bottom-17.5 */
+  position: relative;
+  bottom: 165px; /* 17.5 * 0.25rem */
+}
+
+.time-meridiem {
+  font-family: "Geist", sans-serif;
+
+  font-size: 48px; 
+  line-height: 1;
+
+  color: #202020;
+
+  position: relative;
+  bottom: 160px;
+  right: 15px;
+  transform: rotate(-90deg);
+}
+
+.main-container {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.paper-bg {
+  width: 100vw;
+  height: 100vh;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  background-image: url(./assets/paper.png);
+  background-size: 100% 100%;
+}

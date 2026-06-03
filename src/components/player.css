@@ -1,0 +1,61 @@
+.player-container {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    top: 200px;
+}
+
+.player-img {
+    width: 175px;
+    height: 175px;
+    border-radius: 10px;
+}
+
+.right-container {
+    margin-left: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.content-container {
+    display: flex;
+}
+
+.text-container {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+}
+
+.player-text {
+    width: 250px;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0px;
+    padding: 0px;
+}
+
+.player-title {
+    font-size: 32px;
+}
+
+.player-album {
+    font-size: 20px;
+}
+
+.player-artist {
+    font-size: 20px;
+}
+
+.playback-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+    align-items: center;
+    margin-top: 17.5px;
+    width: 200px;
+}
